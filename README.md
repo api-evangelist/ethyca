@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ethyca is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Ethyca provides a runtime AI and data governance platform that helps enterprises automate privacy compliance, consent orchestration, data subject requests, and policy enforcement at the point of data access. Their solutions include data inventory, automated DSR, and AI governance tools to ensure trustworthy AI deployment across cloud and on‑prem environments.
+
+**Areas:** Company · Data Governance · AI · Privacy · Compliance
+
+## Ethyca on APIs.io
+
+Everything profiled for Ethyca is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ethyca/](https://apis.io/providers/ethyca/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Ethyca API](https://apis.io/apis/ethyca/ethyca-api/) — API reference for Ethyca's data privacy platform
+- [Ethyca Overview API](https://apis.io/apis/ethyca/consent-api/) — Ethyca Overview API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-01); not the provider's own document.
+- [Ethyca Overview API](https://apis.io/apis/ethyca/data-mapping-api/) — Ethyca Overview API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [GetApiV3PrivacyPreferencesCurrentResponse](https://apis.io/schemas/ethyca/ethyca-get-api-v3-privacy-preferences-current-response/)
+- [GetApiV3PrivacyPreferencesResponse](https://apis.io/schemas/ethyca/ethyca-get-api-v3-privacy-preferences-response/)
+- [PatchApiV1PlusDiscoveryMonitorMonitorconfigkeyResultsRequest](https://apis.io/schemas/ethyca/ethyca-patch-api-v1-plus-discovery-monitor-monitorconfigkey-results-request/)
+- [PatchApiV1PrivacyPreferencesRequest](https://apis.io/schemas/ethyca/ethyca-patch-api-v1-privacy-preferences-request/)
+- [PostApiV1PlusDiscoveryMonitorMonitorconfigkeyContentClassifi](https://apis.io/schemas/ethyca/ethyca-post-api-v1-plus-discovery-monitor-monitorconfigkey-content-classifi/)
+- [PostApiV1PlusDiscoveryMonitorMonitorconfigkeyContentClassifi2](https://apis.io/schemas/ethyca/ethyca-post-api-v1-plus-discovery-monitor-monitorconfigkey-content-classifi2/)
+- [PostApiV1PlusDiscoveryMonitorMonitorconfigkeyFieldSamplesReq](https://apis.io/schemas/ethyca/ethyca-post-api-v1-plus-discovery-monitor-monitorconfigkey-field-samples-req/)
+- [PostApiV1PlusDiscoveryMonitorMonitorconfigkeyPathRulesReques](https://apis.io/schemas/ethyca/ethyca-post-api-v1-plus-discovery-monitor-monitorconfigkey-path-rules-reques/)
+- [PostApiV3PrivacyPreferencesFilterStatsRequest](https://apis.io/schemas/ethyca/ethyca-post-api-v3-privacy-preferences-filter-stats-request/)
+- [PostApiV3PrivacyPreferencesRequest](https://apis.io/schemas/ethyca/ethyca-post-api-v3-privacy-preferences-request/)
+- [PostApiV3PrivacyPreferencesResponse](https://apis.io/schemas/ethyca/ethyca-post-api-v3-privacy-preferences-response/)
+- [PutApiV1PlusDiscoveryMonitorRequest](https://apis.io/schemas/ethyca/ethyca-put-api-v1-plus-discovery-monitor-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ethyca Context](https://apis.io/jsonld/ethyca/ethyca-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ethyca API Rules](https://apis.io/rules/ethyca/ethyca-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ethyca Domain Security](https://apis.io/security/ethyca/ethyca-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.ethyca.com/)
+- [Documentation](https://docs.ethyca.com/)
+- [Getting started](https://www.ethyca.com/open-source-onboarding)
+- [API reference](https://www.ethyca.com/docs/api-reference)
+- [Changelog](https://ethyca.com/docs/releases)
+- [Security](https://www.ethyca.com/security)
+- [Trust centre](https://trust.ethyca.com/)
+- [Terms of service](https://www.ethyca.com/guides/terms-of-service-data-infrastructure)
+- [Privacy policy](https://www.ethyca.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 46.6** — developing · rubric 0.27.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 53.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 28.9 |
+
+**Agent readiness 27.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ethyca/](https://apis.io/providers/ethyca/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ethyca: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ethyca/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
